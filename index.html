@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jhens Jorge Flores Puma | ARENS Business Technology</title>
+  <link rel="stylesheet" href="estilos.css">
+  <script src="js/app.js" defer></script>
+</head>
+
+<body>
+
+<!-- LOGO Y MENÚ -->
+<header>
+  <div class="logo">
+    <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+      <path d="M50 5 L92 28 L92 72 L50 95 L8 72 L8 28 Z"
+      fill="none" stroke="#38bdf8" stroke-width="5"/>
+      <path d="M25 68 L50 25 L75 68 M36 52 H64"
+      fill="none" stroke="white" stroke-width="7"
+      stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="50" cy="78" r="5" fill="#38bdf8"/>
+    </svg>
+
+    <div class="logo-text">
+      ARENS.
+      <small>BUSINESS TECHNOLOGY</small>
+    </div>
+  </div>
+
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#sobre-mi">Sobre mí</a>
+    <a href="#servicios">Servicios</a>
+    <a href="#rutina">Mi día</a>
+    <a href="#trabajo">Trabajo</a>
+    <a href="#galeria">Galería</a>
+    <a href="#estudios">Estudios</a>
+    <a href="#proyectos">Proyectos</a>
+    <a href="#vida">Mi vida</a>
+    <a href="#contacto">Contacto</a>
+    <button id="boton-tema" class="boton-tema" type="button">Modo oscuro</button>
+  </nav>
+</header>
+
+<!-- PORTADA -->
+<section class="inicio" id="inicio">
+  <div>
+    <p class="etiqueta">PORTAFOLIO PERSONAL Y PROFESIONAL</p>
+
+    <h1>JHENS JORGE<br><span>FLORES PUMA</span></h1>
+
+    <h2>Especialista en Redes y Comunicaciones</h2>
+
+    <p>
+      Soy una persona comprometida con el trabajo, el aprendizaje y el
+      crecimiento profesional. Me especializo en telecomunicaciones,
+      redes, fibra óptica e infraestructura tecnológica.
+    </p>
+
+    <p class="saludo" id="saludo">Hola</p>
+
+    <a class="boton" href="#sobre-mi">CONOCE MI HISTORIA</a>
+  </div>
+</section>
+
+<!-- SOBRE MI -->
+<section id="sobre-mi">
+
+  <h2>Sobre mí</h2>
+
+  <p>
+    Mi nombre es Jhens Jorge Flores Puma. Soy una persona trabajadora,
+    responsable y perseverante. Me gusta aprender cosas nuevas,
+    enfrentar desafíos y adquirir experiencia en el mundo de la tecnología.
+  </p>
+
+  <p>
+    Actualmente me desempeño en el área de telecomunicaciones,
+    participando en actividades relacionadas con redes, instalaciones,
+    fibra óptica, fusión y certificación.
+  </p>
+
+  <!-- TEXTO ADICIONAL OCULTO -->
+  <div id="texto-extra" class="oculto">
+
+    <p>
+      Además, me apasiona el desarrollo web y la programación, lo que me
+      permite complementar mis habilidades técnicas con herramientas
+      digitales e innovación tecnológica para construir soluciones integrales.
+    </p>
+
+    <p>
+      Mi objetivo es seguir creciendo profesionalmente, fortaleciendo
+      constantemente mis conocimientos y habilidades en el área de
+      tecnología, informática y telecomunicaciones. Busco adquirir nuevas
+      experiencias, aprender de los desafíos que se presentan en el ámbito
+      laboral y académico, y mantenerme actualizado frente a los avances
+      tecnológicos y las nuevas herramientas digitales.
+    </p>
+
+    <p>
+      Aspiro a convertirme en un profesional altamente capacitado,
+      responsable, creativo y comprometido con mi trabajo, capaz de
+      desarrollar soluciones eficientes e innovadoras que contribuyan
+      al crecimiento de las empresas y al bienestar de las personas.
+    </p>
+
+    <p>
+      Asimismo, deseo ampliar mis conocimientos en redes de comunicación,
+      fibra óptica, infraestructura tecnológica, programación, sistemas
+      informáticos, seguridad y soporte técnico.
+    </p>
+
+    <p>
+      Uno de mis principales propósitos es desarrollar mis propios
+      proyectos tecnológicos, desde la planificación y el diseño hasta
+      su implementación y funcionamiento, aplicando los conocimientos
+      adquiridos para resolver problemas reales y satisfacer diferentes
+      necesidades.
+    </p>
+
+    <p>
+      También quiero fortalecer mi capacidad de liderazgo, trabajo en
+      equipo, comunicación, organización y toma de decisiones.
+    </p>
+
+    <p>
+      A largo plazo, tengo la visión de consolidar mis propios proyectos
+      y emprendimientos tecnológicos, construir una empresa reconocida
+      por su innovación, calidad y compromiso, y brindar servicios y
+      soluciones tecnológicas que generen un impacto positivo.
+    </p>
+
+    <p>
+      Estoy convencido de que, con esfuerzo, disciplina, perseverancia
+      y aprendizaje continuo, podré alcanzar mis metas, superar nuevos
+      retos y construir un futuro profesional lleno de oportunidades
+      y logros.
+    </p>
+
+  </div>
+
+  <!-- BOTÓN FUNCIONAL -->
+  <button class="boton" id="leer-mas" type="button">
+    Leer más
+  </button>
+
+</section>
+
+<!-- SERVICIOS (Generado desde JavaScript - Paso 1) -->
+<section id="servicios">
+  <h2>Mis servicios</h2>
+  <div class="fila" id="servicios-lista"></div>
+</section>
+
+<!-- RUTINA -->
+<section id="rutina">
+  <h2>Mi día a día</h2>
+
+  <div class="tarjetas">
+
+    <div class="tarjeta">
+      <h3>🌅 5:00 a. m.</h3>
+      <p>Me levanto, me ducho, me visto y me preparo para comenzar el día.</p>
+    </div>
+
+    <div class="tarjeta">
+      <h3>🚆 Traslado</h3>
+      <p>Me dirijo al trabajo utilizando el tren.</p>
+    </div>
+
+    <div class="tarjeta">
+      <h3>🛠️ Jornada laboral</h3>
+      <p>Realizo actividades técnicas de telecomunicaciones y trabajo con mis compañeros.</p>
+    </div>
+
+    <div class="tarjeta">
+      <h3>🔬 Actividades técnicas</h3>
+      <p>Realizo trabajos de fusión, revisión de conexiones y certificación de fibra óptica.</p>
+    </div>
+
+    <div class="tarjeta">
+      <h3>🌙 Al terminar</h3>
+      <p>Regreso a casa, descanso y dedico tiempo a mis estudios y aprendizaje.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- TRABAJO -->
+<section id="trabajo">
+  <h2>Mi trabajo: Telecomunicaciones</h2>
+
+  <p>
+    Trabajo en el sector de telecomunicaciones, donde participo en
+    actividades relacionadas con infraestructura y redes.
+  </p>
+
+  <div class="tarjetas">
+
+    <div class="tarjeta">
+      <img class="foto" src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=800" alt="Peinado de gabinete">
+      <h3>Peinado de gabinetes</h3>
+      <p>Organización de fibras, patch cords y conexiones dentro de gabinetes de telecomunicaciones.</p>
+    </div>
+
+    <div class="tarjeta">
+      <img class="foto" src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?w=800" alt="Organización de racks">
+      <h3>Organización de racks</h3>
+      <p>Distribución ordenada de cableado y conexiones de comunicaciones.</p>
+    </div>
+
+    <div class="tarjeta">
+      <img class="foto" src="https://images.unsplash.com/photo-1520869562399-e772f042f422?w=800" alt="Rack de telecomunicaciones">
+      <h3>Instalaciones</h3>
+      <p>Instalación, revisión y organización de equipos tecnológicos.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- FIBRA ÓPTICA -->
+<section id="fibra">
+  <h2>Especialidad: Fibra óptica</h2>
+
+  <div class="tarjetas">
+
+    <div class="tarjeta">
+      <img class="foto" src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=800" alt="Gabinete ODF">
+      <h3>Distribución ODF</h3>
+      <p>Organización de fibras ópticas y conexiones en paneles de distribución.</p>
+    </div>
+
+    <div class="tarjeta">
+      <img class="foto" src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=800" alt="Fusión de fibra">
+      <h3>Fusión de fibra</h3>
+      <p>Preparación y empalme de fibras ópticas mediante equipos fusionadores.</p>
+    </div>
+
+    <div class="tarjeta">
+      <img class="foto" src="https://images.unsplash.com/photo-1581092921461-eab62e97a780?w=800" alt="Certificación OTDR">
+      <h3>Certificación EXFO OTDR</h3>
+      <p>Medición y evaluación de enlaces ópticos mediante equipos de certificación.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- GALERÍA (Generada desde JavaScript) -->
+<section class="galeria" id="galeria">
+  <h2 class="centro">Galería de trabajos</h2>
+  <p class="centro">Imágenes de referencia de redes, gabinetes y telecomunicaciones.</p>
+  <p class="total centro" id="total-proyectos"></p>
+  <div class="galeria-grid" id="galeria-grid"></div>
+</section>
+
+<!-- PROYECTOS -->
+<section id="proyectos">
+  <h2>Mis proyectos y experiencia</h2>
+
+  <div class="tarjetas">
+
+    <div class="tarjeta">
+      <img class="foto" src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=800" alt="Edificio">
+      <h3>🏫 Colegios Bicentenario</h3>
+      <p>Actualmente participo en trabajos de telecomunicaciones en los nuevos Colegios Bicentenario de San Juan de Lurigancho.</p>
+    </div>
+
+    <div class="tarjeta">
+      <img class="foto" src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=800" alt="Electrónica">
+      <h3>💡 Proyectos tecnológicos</h3>
+      <p>Me interesa desarrollar soluciones tecnológicas y aprender sobre automatización, electrónica y programación.</p>
+    </div>
+
+    <div class="tarjeta">
+      <img class="foto" src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800" alt="Red global">
+      <h3>📡 Infraestructura</h3>
+      <p>Participación en actividades de instalación, conexiones y organización de infraestructura de telecomunicaciones.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- ESTUDIOS -->
+<section id="estudios">
+  <h2>Mis estudios y aprendizaje</h2>
+
+  <div class="tarjetas">
+
+    <div class="tarjeta">
+      <img class="foto" src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=800" alt="Estudiantes">
+      <h3>🎓 SENATI</h3>
+      <p>Formación técnica y aprendizaje de competencias digitales, tecnología y conocimientos relacionados con la industria.</p>
+    </div>
+
+    <div class="tarjeta">
+      <img class="foto" src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=800" alt="Python">
+      <h3>🐍 Programación Python</h3>
+      <p>Aprendo programación, estructuras condicionales, bucles, funciones y programación orientada a objetos.</p>
+    </div>
+
+    <div class="tarjeta">
+      <img class="foto" src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=800" alt="Tecnología">
+      <h3>💻 Tecnología</h3>
+      <p>Interés en redes, sistemas operativos, inteligencia artificial y herramientas digitales.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- HABILIDADES (Generado desde JavaScript) -->
+<section id="habilidades-seccion">
+  <h2>Mis habilidades</h2>
+  <div class="tarjetas" id="lista-habilidades"></div>
+</section>
+
+<!-- VIDA PERSONAL -->
+<section id="vida">
+  <h2>Mi vida personal</h2>
+
+  <div class="tarjetas">
+
+    <div class="tarjeta">
+      <img class="foto" src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=800" alt="Fútbol">
+      <h3>⚽ Fútbol</h3>
+      <p>Me gusta jugar fútbol y compartir momentos deportivos.</p>
+    </div>
+
+    <div class="tarjeta">
+      <img class="foto" src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=800" alt="Amigos">
+      <h3>🤝 Amistades</h3>
+      <p>Valoro la amistad, el compañerismo y los buenos momentos.</p>
+    </div>
+
+    <div class="tarjeta">
+      <img class="foto" src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?w=800" alt="Metas">
+      <h3>🚀 Superación personal</h3>
+      <p>Me gusta plantearme objetivos, aprender y trabajar por un futuro mejor.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- METAS -->
+<section id="metas">
+  <h2>Mis metas y sueños</h2>
+
+  <div class="tarjeta">
+    <p>Quiero seguir creciendo en el mundo de las telecomunicaciones, adquirir nuevos conocimientos y convertirme en un profesional cada vez más preparado.</p>
+    <p>También quiero desarrollar ARENS Business Technology, una marca enfocada en soluciones tecnológicas, telecomunicaciones e innovación.</p>
+    <p>Creo que el esfuerzo, la disciplina y la perseverancia son fundamentales para alcanzar mis objetivos.</p>
+  </div>
+</section>
+
+<!-- MARCA ARENS -->
+<section id="arens">
+  <div class="centro">
+
+    <p class="etiqueta">MI MARCA PERSONAL</p>
+
+    <div class="logo-grande">
+      <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+        <path d="M50 5 L92 28 L92 72 L50 95 L8 72 L8 28 Z"
+        fill="none" stroke="#38bdf8" stroke-width="5"/>
+        <path d="M25 68 L50 25 L75 68 M36 52 H64"
+        fill="none" stroke="white" stroke-width="7"
+        stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="50" cy="78" r="5" fill="#38bdf8"/>
+      </svg>
+
+      <div>
+        <h3>ARENS</h3>
+        <p>BUSINESS TECHNOLOGY</p>
+      </div>
+    </div>
+
+    <h3>Telecomunicaciones &amp; Soluciones Tecnológicas</h3>
+    <p>Innovación, conectividad y tecnología para el futuro.</p>
+
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto">
+  <h2>Contacto</h2>
+
+  <div class="datos">
+    <h3>Jhens Jorge Flores Puma</h3>
+    <p>Especialista en Redes y Comunicaciones</p>
+    <hr>
+    <p>📧 Correo: florespumajhensjorge@gmail.com</p>
+    <p>📍 Ubicación: Perú</p>
+    <p>🏢 Marca: ARENS Business Technology</p>
+    <a class="boton" href="mailto:florespumajhensjorge@gmail.com">ENVIAR CORREO</a>
+  </div>
+</section>
+
+<!-- PIE DE PÁGINA -->
+<footer>
+  <h2>JHENS JORGE FLORES PUMA</h2>
+  <p>ARENS | BUSINESS TECHNOLOGY</p>
+  <p>© <span id="anio">2026</span> - Todos los derechos reservados.</p>
+  <p>Construyendo mi futuro con tecnología y perseverancia.</p>
+</footer>
+
+</body>
+</html>
