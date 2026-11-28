@@ -248,12 +248,28 @@ if (tituloServicios) {
     });
   }
 
-  // Limpiar el borrador al enviar el formulario correctamente
-  if (formulario) {
-    formulario.addEventListener("submit", () => {
-      localStorage.removeItem(CLAVE_BORRADOR);
+// Limpiar el borrador tras un envío de prueba válido
+if (formulario) {
+    formulario.addEventListener("submit", (e) => {
+        e.preventDefault();
+
+        if (!formulario.checkValidity()) {
+            formulario.reportValidity();
+            return;
+        }
+
+        localStorage.removeItem(CLAVE_BORRADOR);
+
+        formulario.reset();
+
+        if (contadorMensaje) {
+            contadorMensaje.textContent = "0";
+        }
+
+        alert("Prueba de formulario completada correctamente.");
     });
-  }
+}
+
 
 });
 // Servicios generados dinámicamente con JavaScript.
