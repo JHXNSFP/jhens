@@ -410,3 +410,46 @@ footer {
         grid-template-columns: 1fr;
     }
 }
+
+/* FORMULARIO DE CONTACTO */
+
+.formulario-contacto {
+    background: var(--panel);
+    border: 1px solid var(--borde);
+    border-radius: 15px;
+    padding: 30px;
+    margin-top: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.formulario-contacto h3 {
+    color: var(--azul);
+    font-size: 25px;
+}
+
+.formulario-contacto input,
+.formulario-contacto textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--borde);
+    border-radius: 8px;
+    background: var(--fondo);
+    color: var(--texto);
+    font-size: 16px;
+}
+
+.formulario-contacto button {
+    background: var(--azul);
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#contador {
+    color: var(--azul);
+    font-weight: bold;
+}
