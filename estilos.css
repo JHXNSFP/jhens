@@ -370,4 +370,43 @@ footer {
   .logo-grande h3 {
     font-size: 25px;
   }
-}                                                                   
+}    
+
+/* DISEÑO DE TARJETAS DE SERVICIOS */
+
+#servicios-lista {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    margin-top: 25px;
+}
+
+#servicios-lista .mini-tarjeta {
+    background: var(--panel);
+    border: 1px solid var(--borde);
+    border-radius: 15px;
+    padding: 25px;
+    transition: 0.3s ease;
+}
+
+#servicios-lista .mini-tarjeta h3 {
+    color: var(--azul);
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+#servicios-lista .mini-tarjeta p {
+    color: var(--texto);
+}
+
+#servicios-lista .mini-tarjeta:hover {
+    transform: translateY(-5px);
+    border-color: var(--azul);
+    box-shadow: 0 5px 20px #0284c733;
+}
+
+@media (max-width: 700px) {
+    #servicios-lista {
+        grid-template-columns: 1fr;
+    }
+}
