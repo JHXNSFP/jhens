@@ -135,6 +135,15 @@ document.addEventListener("DOMContentLoaded", function () {
     }
   }
 
+// Contador automático de servicios
+const tituloServicios = document.getElementById("titulo-servicios");
+
+if (tituloServicios) {
+    tituloServicios.textContent =
+        `Mis servicios (${servicios.length})`;
+}
+
+
   // ==========================================
   // 6. Proyectos: arreglo de objetos
   // ==========================================
